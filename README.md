@@ -28,8 +28,12 @@ Tools: VS Code • GitHub • Vercel 🚀
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Kaushik420-tech&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### 🔝 Recent Repositories
+- [react-event-state](https://github.com/Kaushik420-tech/react-event-state) — React events &amp; state practice
+- [b14-web-dev-portfolio](https://github.com/Kaushik420-tech/b14-web-dev-portfolio) — web dev portfolio
+- [Blood_Book_Managment](https://github.com/Kaushik420-tech/Blood_Book_Managment) — C console app
+- [JAVA-lab](https://github.com/Kaushik420-tech/JAVA-lab) — Java lab exercises
+- [TEXT-BASED-ADVENTURE-GAME](https://github.com/Kaushik420-tech/TEXT-BASED-ADVENTURE-GAME) — text adventure in C
 
 ---
 [![](https://komarev.com/ghpvc/?username=Kaushik420-tech&icon=0&color=0)](https://visitcount.itsvg.in)
@@ -37,8 +41,4 @@ Tools: VS Code • GitHub • Vercel 🚀
 ### 🤝 Friends
 Big shoutout to [@ImAd1tya](https://github.com/ImAd1tya) 👋
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kaushik420-tech/Kaushik420-tech/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kaushik420-tech/Kaushik420-tech/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Kaushik420-tech/Kaushik420-tech/output/github-snake.svg" />
-</picture>
+![](https://activity-graph.vercel.app/graph?username=Kaushik420-tech&theme=github-dark&color=6EE7F9&line=A78BFA&point=ffffff&hide_border=true)
